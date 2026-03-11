@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Clinique Sainte-Croix Reims</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-inner container">
+      <a href="index.html" class="logo">
+        <span class="logo-cross">✚</span>
+        <span class="logo-text">Clinique<br><strong>Sainte-Croix</strong></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="apropos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn-header">Prendre contact</a>
+    </div>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="hero-tag">Nous joindre</p>
+      <h1 class="page-hero-title">Contactez-nous</h1>
+      <p class="page-hero-sub">Notre équipe administrative est à votre disposition pour répondre à toutes vos questions et vous orienter vers les bons services.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT PRINCIPAL ===== -->
+  <section class="contact-section container">
+
+    <!-- Informations de contact -->
+    <div class="contact-info">
+      <h2 class="section-title">Informations pratiques</h2>
+
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Adresse</h4>
+          <address>
+            Clinique Sainte-Croix<br>
+            12 rue du Docteur Laennec<br>
+            51100 Reims, France
+          </address>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <div>
+          <h4>Téléphone</h4>
+          <p><a href="tel:+33326000000">07 88 39 28 62</a></p>
+          <p class="contact-note">Standard ouvert du lun. au ven. de 8h à 19h, sam. de 8h à 13h</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">✉</div>
+        <div>
+          <h4>Email</h4>
+          <p><a href="mailto:contact@clinique-saintecroix.fr">contact@clinique-saintecroix.fr</a></p>
+          <p class="contact-note">Réponse sous 24 à 48h ouvrées</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">🚨</div>
+        <div>
+          <h4>Urgences</h4>
+          <p>Service disponible <strong>24h/24 — 7j/7</strong></p>
+          <p class="contact-note">Pour toute urgence vitale, composez le <strong>15</strong> (SAMU).</p>
+        </div>
+      </div>
+
+      <!-- Zone carte -->
+      <div class="map-zone">
+        <div class="img-placeholder img-placeholder--map">
+          <span>📷 Zone carte attendue : carte Google Maps ou OpenStreetMap centrée sur le 12 rue du Docteur Laennec, 51100 Reims, avec marqueur de localisation de la clinique. Vous pouvez intégrer une iframe Google Maps ici.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulaire de contact -->
+    <div class="contact-form-wrap">
+      <h2 class="section-title">Envoyez-nous un message</h2>
+      <p class="form-intro">Remplissez ce formulaire pour toute demande d'information, de rendez-vous ou de renseignement administratif. Nous vous répondrons dans les meilleurs délais.</p>
+
+      <!-- Confirmation (masquée par défaut) -->
+      <div class="form-success" id="form-success">
+        ✅ Votre message a bien été envoyé. Nous vous répondrons prochainement.
+      </div>
+
+      <form class="form" id="contact-form" onsubmit="handleSubmit(event)">
+
+        <div class="form-group">
+          <label for="nom">Nom complet <span class="required">*</span></label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            placeholder="Ex : Marie Dupont"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Adresse email <span class="required">*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Ex : marie.dupont@email.fr"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="sujet">Sujet</label>
+          <input
+            type="text"
+            id="sujet"
+            name="sujet"
+            placeholder="Ex : Demande de rendez-vous, renseignement…"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span class="required">*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Décrivez votre demande ici…"
+            required
+          ></textarea>
+        </div>
+
+        <p class="form-legal">* Champs obligatoires. Vos données sont utilisées uniquement pour répondre à votre demande.</p>
+
+        <button type="submit" class="btn-primary btn-submit">Envoyer le message</button>
+
+      </form>
+    </div>
+
+  </section>
+
+  <!-- ===== HORAIRES ===== -->
+  <section class="horaires">
+    <div class="container">
+      <span class="section-tag" style="text-align:center; display:block;">Organisation</span>
+      <h2 class="section-title" style="text-align:center;">Horaires d'ouverture</h2>
+      <div class="horaires-grid">
+        <div class="horaire-card">
+          <h4>Accueil & Administration</h4>
+          <table class="horaire-table">
+            <tr><td>Lundi – Vendredi</td><td>8h00 – 19h00</td></tr>
+            <tr><td>Samedi</td><td>8h00 – 13h00</td></tr>
+            <tr><td>Dimanche</td><td>Fermé</td></tr>
+          </table>
+        </div>
+        <div class="horaire-card">
+          <h4>Consultations médicales</h4>
+          <table class="horaire-table">
+            <tr><td>Lundi – Vendredi</td><td>8h30 – 18h30</td></tr>
+            <tr><td>Samedi</td><td>9h00 – 12h00</td></tr>
+            <tr><td>Sur rendez-vous uniquement</td><td>—</td></tr>
+          </table>
+        </div>
+        <div class="horaire-card">
+          <h4>Service d'hospitalisation</h4>
+          <table class="horaire-table">
+            <tr><td>Visites aux patients</td><td>13h00 – 20h00</td></tr>
+            <tr><td>Équipe soignante</td><td>24h/24 – 7j/7</td></tr>
+            <tr><td>Urgences internes</td><td>24h/24 – 7j/7</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-col">
+        <a href="index.html" class="logo logo--footer">
+          <span class="logo-cross">✚</span>
+          <span class="logo-text">Clinique<br><strong>Sainte-Croix</strong></span>
+        </a>
+        <p class="footer-desc">Établissement médical de proximité au service de la santé des Rémois depuis plus de 20 ans.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Liens rapides</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          12 rue du Docteur Laennec<br>
+          51100 Reims, France
+        </address>
+        <p>📞 <a href="tel:+33326000000">07 88 39 28 62</a></p>
+        <p>✉ <a href="mailto:contact@clinique-saintecroix.fr">contact@clinique-saintecroix.fr</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Horaires d'accueil</h4>
+        <p>Lun – Ven : 8h00 – 19h00</p>
+        <p>Samedi : 8h00 – 13h00</p>
+        <p>Urgences : 24h/24 – 7j/7</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2017 Clinique Sainte-Croix — Reims. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPT FORMULAIRE ===== -->
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      var form = document.getElementById('contact-form');
+      var success = document.getElementById('form-success');
+      form.reset();
+      success.style.display = 'block';
+      setTimeout(function() {
+        success.style.display = 'none';
+      }, 5000);
+    }
+  </script>
+
+</body>
+</html>
